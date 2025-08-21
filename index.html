@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>FreshCart - Simple E-commerce</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-50 text-gray-900">
+
+  <!-- Navbar -->
+  <header class="bg-green-600 text-white shadow-md">
+    <div class="container mx-auto flex items-center justify-between py-4 px-6">
+      <h1 class="text-3xl font-bold">FreshCart</h1>
+      <nav class="hidden md:flex space-x-6 font-medium">
+        <a href="#" class="hover:text-yellow-300">Home</a>
+        <a href="#" class="hover:text-yellow-300">Shop</a>
+        <a href="#" class="hover:text-yellow-300">Deals</a>
+        <a href="#" class="hover:text-yellow-300">Contact</a>
+      </nav>
+      <button class="relative">
+        🛒
+        <span class="absolute -top-2 -right-2 bg-yellow-400 text-black text-xs px-1 rounded-full">3</span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="bg-gradient-to-r from-green-500 to-green-700 text-white py-16">
+    <div class="container mx-auto text-center px-4">
+      <h2 class="text-4xl md:text-5xl font-bold mb-4">Fresh Deals Everyday 🍏</h2>
+      <p class="text-lg mb-6">Get organic products delivered to your door at the best price.</p>
+      <a href="#" class="bg-yellow-400 text-green-900 px-6 py-3 rounded-full font-semibold shadow-lg hover:bg-yellow-300">Shop Now</a>
+    </div>
+  </section>
+
+  <!-- Categories Section -->
+  <section class="container mx-auto py-16 px-6">
+    <h3 class="text-2xl font-bold text-center mb-10">Shop by Category</h3>
+    <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-6">
+      <div class="bg-white p-6 rounded-lg shadow hover:shadow-lg text-center">
+        <img src="images/fruits.jpg" alt="Fruits" class="w-full h-32 object-cover mb-4 rounded-md">
+        <h4 class="font-semibold">Fruits</h4>
+      </div>
+      <div class="bg-white p-6 rounded-lg shadow hover:shadow-lg text-center">
+        <img src="images/vagitables.jpg" alt="Vegetables" class="w-full h-32 object-cover mb-4 rounded-md">
+        <h4 class="font-semibold">Vegetables</h4>
+      </div>
+      <div class="bg-white p-6 rounded-lg shadow hover:shadow-lg text-center">
+        <img src="images/snacks.jpg" alt="Snacks" class="w-full h-32 object-cover mb-4 rounded-md">
+        <h4 class="font-semibold">Snacks</h4>
+      </div>
+      <div class="bg-white p-6 rounded-lg shadow hover:shadow-lg text-center">
+        <img src="images/drinks.jpg" alt="Drinks" class="w-full h-32 object-cover mb-4 rounded-md">
+        <h4 class="font-semibold">Drinks</h4>
+      </div>
+    </div>
+  </section>
+
+  <!-- Featured Products -->
+  <section class="bg-gray-100 py-16 px-6">
+    <div class="container mx-auto">
+      <h3 class="text-2xl font-bold text-center mb-10">Featured Products</h3>
+      <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-8">
+        <div class="bg-white rounded-lg shadow p-4 text-center">
+          <img src="images/apples.jpg" alt="Apple" class="w-full h-40 object-cover rounded-md mb-4">
+          <h4 class="text-lg font-semibold">Fresh Apple</h4>
+          <p class="text-gray-600 mb-2">$4.99 / kg</p>
+          <button class="bg-green-600 text-white px-4 py-2 rounded hover:bg-green-700">Add to Cart</button>
+        </div>
+        <div class="bg-white rounded-lg shadow p-4 text-center">
+          <img src="images/milks.jpg" alt="Milk" class="w-full h-40 object-cover rounded-md mb-4">
+          <h4 class="text-lg font-semibold">Organic Milk</h4>
+          <p class="text-gray-600 mb-2">$2.50 / L</p>
+          <button class="bg-green-600 text-white px-4 py-2 rounded hover:bg-green-700">Add to Cart</button>
+        </div>
+        <div class="bg-white rounded-lg shadow p-4 text-center">
+          <img src="images/bread.jpeg" alt="Bread" class="w-full h-40 object-cover rounded-md mb-4">
+          <h4 class="text-lg font-semibold">Brown Bread</h4>
+          <p class="text-gray-600 mb-2">$1.99</p>
+          <button class="bg-green-600 text-white px-4 py-2 rounded hover:bg-green-700">Add to Cart</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-green-700 text-white py-8">
+    <div class="container mx-auto grid grid-cols-1 md:grid-cols-3 gap-8 px-6">
+      <div>
+        <h5 class="text-lg font-semibold mb-4">About FreshCart</h5>
+        <p>FreshCart is your organic grocery partner. Quality and freshness guaranteed.</p>
+      </div>
+      <div>
+        <h5 class="text-lg font-semibold mb-4">Quick Links</h5>
+        <ul class="space-y-2">
+          <li><a href="#" class="hover:text-yellow-300">Home</a></li>
+          <li><a href="#" class="hover:text-yellow-300">Shop</a></li>
+          <li><a href="#" class="hover:text-yellow-300">Deals</a></li>
+        </ul>
+      </div>
+      <div>
+        <h5 class="text-lg font-semibold mb-4">Contact</h5>
+        <p>Email: hello@freshcart.com</p>
+        <p>Phone: +880 1234 567890</p>
+      </div>
+    </div>
+    <div class="text-center mt-8 text-sm">&copy; 2025 FreshCart. All rights reserved.</div>
+  </footer>
+
+</body>
+</html>
